@@ -1,0 +1,159 @@
+
+/* =========================
+   CONTENEDOR GENERAL
+========================= */
+.login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* =========================
+   CARD LOGIN / REGISTER
+========================= */
+.loginCard,
+.registerCard {
+  background: #111827;
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  transition: transform 0.2s ease;
+}
+
+.loginCard:hover,
+.registerCard:hover {
+  transform: translateY(-3px);
+}
+
+/* =========================
+   LOGO
+========================= */
+.logo {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   TITULOS
+========================= */
+.loginCard h1,
+.registerCard h1 {
+  text-align: center;
+  font-size: 20px;
+}
+
+/* =========================
+   INPUT LOGIN
+========================= */
+.input {
+  display: flex;
+  align-items: center;
+  background: #1f2937;
+  padding: 12px;
+  border-radius: 10px;
+  gap: 10px;
+}
+
+.input input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+}
+
+/* =========================
+   FORM REGISTER GRID
+========================= */
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.formGrid input,
+.formGrid select {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #1f2937;
+  color: white;
+  outline: none;
+}
+
+/* campos grandes */
+.formGrid input[name="email"],
+.formGrid input[name="direccion"],
+.formGrid input[name="telefono"],
+.formGrid input[name="saldoDisponible"] {
+  grid-column: span 2;
+}
+
+/* =========================
+   BOTONES
+========================= */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+/* BOTÓN PRINCIPAL */
+button:not(.registerButton) {
+  background: #22c55e;
+  color: white;
+}
+
+button:not(.registerButton):hover {
+  background: #16a34a;
+}
+
+/* BOTÓN SECUNDARIO */
+.registerButton {
+  background: transparent;
+  border: 1px solid #22c55e;
+  color: #22c55e;
+}
+
+.registerButton:hover {
+  background: #22c55e;
+  color: white;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 500px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .formGrid input[name="email"],
+  .formGrid input[name="direccion"],
+  .formGrid input[name="telefono"],
+  .formGrid input[name="saldoDisponible"] {
+    grid-column: span 1;
+  }
+}

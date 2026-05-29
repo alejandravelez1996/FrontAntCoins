@@ -1,0 +1,50 @@
+.historial-container {
+  padding: 20px;
+  color: white;
+}
+
+.historial-container h2 {
+  margin-bottom: 20px;
+}
+
+.tabla-gastos {
+  width: 100%;
+  border-collapse: collapse;
+  background: #111827;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tabla-gastos th,
+.tabla-gastos td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #1f2937;
+}
+
+.tabla-gastos th {
+  background: #0f172a;
+  color: #94a3b8;
+}
+
+.tabla-gastos td {
+  color: white;
+}
+
+.acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-icon {
+  background: #1f2937;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.btn-icon:hover {
+  background: #374151;
+}

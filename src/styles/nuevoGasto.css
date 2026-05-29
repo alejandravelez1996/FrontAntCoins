@@ -1,0 +1,122 @@
+.ng-page {
+  padding: 20px;
+  background: #0f172a;
+  min-height: 100vh;
+  color: white;
+}
+
+/* CENTRADO */
+.ng-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+}
+
+/* TARJETA */
+.ng-card {
+  background: #111827;
+  padding: 35px;
+  border-radius: 16px;
+
+  width: 100%;
+  max-width: 550px;
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* TITULO */
+.ng-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+/* LABELS */
+.ng-card label {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+/* INPUTS Y SELECTS (TODOS IGUALES) */
+.ng-card input,
+.ng-card select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+
+  border-radius: 10px;
+  border: none;
+
+  background: #1f2937;
+  color: white;
+
+  outline: none;
+  font-size: 14px;
+
+  box-sizing: border-box;
+}
+
+/* FOCUS */
+.ng-card input:focus,
+.ng-card select:focus {
+  border: 1px solid #22c55e;
+}
+
+/* FILAS */
+.ng-row {
+  display: flex;
+  gap: 12px;
+}
+
+/* COLUMNAS IGUALES */
+.ng-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 🔥 IMPORTANTE: NO TOCAR ANCHO DEL MONTO */
+.ng-col input[name="monto"] {
+  width: 100%; /* igual que los demás */
+  font-size: 14px;
+  font-weight: normal;
+}
+
+/* quitar flechas number */
+.ng-col input[name="monto"]::-webkit-outer-spin-button,
+.ng-col input[name="monto"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* BOTÓN */
+.ng-button {
+  width: 100%;
+  padding: 13px;
+
+  background: #22c55e;
+  border: none;
+  border-radius: 10px;
+
+  color: white;
+  cursor: pointer;
+
+  font-size: 15px;
+}
+
+.ng-button:hover {
+  background: #16a34a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .ng-row {
+    flex-direction: column;
+  }
+
+  .ng-card {
+    padding: 25px;
+  }
+}
